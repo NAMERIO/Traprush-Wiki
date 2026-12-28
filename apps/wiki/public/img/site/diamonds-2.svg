@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" width="200" height="160">
+    <defs>
+        <g id="gem" shape-rendering="crispEdges">
+            <rect x="14" y="0" width="70" height="7" fill="#434a5f" />
+            <rect x="7" y="7" width="84" height="7" fill="#434a5f" />
+            <rect x="0" y="14" width="21" height="7" fill="#434a5f" />
+            <rect x="21" y="14" width="56" height="7" fill="#1490c3" />
+            <rect x="77" y="14" width="21" height="7" fill="#434a5f" />
+            <rect x="0" y="21" width="14" height="7" fill="#434a5f" />
+            <rect x="14" y="21" width="7" height="7" fill="#1490c3" />
+            <rect x="21" y="21" width="56" height="7" fill="#2cc5f6" />
+            <rect x="77" y="21" width="7" height="7" fill="#1490c3" />
+            <rect x="84" y="21" width="14" height="7" fill="#434a5f" />
+            <rect x="0" y="28" width="14" height="7" fill="#434a5f" />
+            <rect x="14" y="28" width="7" height="7" fill="#1490c3" />
+            <rect x="21" y="28" width="56" height="7" fill="#2cc5f6" />
+            <rect x="77" y="28" width="7" height="7" fill="#1490c3" />
+            <rect x="84" y="28" width="14" height="7" fill="#434a5f" />
+            <rect x="0" y="35" width="14" height="7" fill="#434a5f" />
+            <rect x="14" y="35" width="70" height="7" fill="#1490c3" />
+            <rect x="84" y="35" width="14" height="7" fill="#434a5f" />
+            <rect x="0" y="42" width="21" height="7" fill="#434a5f" />
+            <rect x="21" y="42" width="28" height="7" fill="#2cc5f6" />
+            <rect x="49" y="42" width="28" height="7" fill="#1490c3" />
+            <rect x="77" y="42" width="21" height="7" fill="#434a5f" />
+            <rect x="7" y="49" width="21" height="7" fill="#434a5f" />
+            <rect x="28" y="49" width="21" height="7" fill="#2cc5f6" />
+            <rect x="49" y="49" width="21" height="7" fill="#1490c3" />
+            <rect x="70" y="49" width="21" height="7" fill="#434a5f" />
+            <rect x="14" y="56" width="21" height="7" fill="#434a5f" />
+            <rect x="35" y="56" width="14" height="7" fill="#2cc5f6" />
+            <rect x="49" y="56" width="14" height="7" fill="#1490c3" />
+            <rect x="63" y="56" width="21" height="7" fill="#434a5f" />
+            <rect x="21" y="63" width="21" height="7" fill="#434a5f" />
+            <rect x="42" y="63" width="7" height="7" fill="#2cc5f6" />
+            <rect x="49" y="63" width="7" height="7" fill="#1490c3" />
+            <rect x="56" y="63" width="21" height="7" fill="#434a5f" />
+            <rect x="28" y="70" width="42" height="7" fill="#434a5f" />
+            <rect x="35" y="77" width="28" height="7" fill="#434a5f" />
+            <rect x="42" y="84" width="14" height="7" fill="#434a5f" />
+        </g>
+        <path id="spark" d="M0 -12Q2 -2 12 0Q2 2 0 12Q-2 2 -12 0Q-2 -2 0 -12Z" fill="#ffffff" />
+    </defs>
+
+    <ellipse cx="100" cy="142" rx="70" ry="10" fill="#000000" opacity=".28" />
+    <use href="#gem" transform="translate(30 62) scale(0.62)" />
+    <use href="#gem" transform="translate(108 60) scale(0.62)" />
+    <use href="#gem" transform="translate(68 30) scale(0.66)" />
+    <use href="#gem" transform="translate(42 82) scale(0.66)" />
+    <use href="#gem" transform="translate(98 84) scale(0.66)" />
+    <use href="#gem" transform="translate(70 92) scale(0.6)" />
+    <use href="#spark" transform="translate(160 40) scale(1.2)" />
+    <use href="#spark" transform="translate(46 34) scale(0.9)" />
+</svg>

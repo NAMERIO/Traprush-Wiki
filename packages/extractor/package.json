@@ -1,0 +1,20 @@
+{
+  "name": "@traprush-wiki/extractor",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "extract": "tsx src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@traprush-wiki/types": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "playwright-core": "1.64.0",
+    "sharp": "^0.35.6",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}

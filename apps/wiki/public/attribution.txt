@@ -1,0 +1,22 @@
+TrapRush Wiki: artwork and sound credits
+
+All pictures and sounds come from TrapRush (https://traprush.io). Its art and sounds are made by, or based on work from:
+
+The Soft Type Project: Jersey 15 font (SIL Open Font License 1.1, see /fonts/Jersey15-OFL.txt)
+Kenney: Pixel Platformer, with its Industrial and Farm expansions, and the Impact, Interface and Sci-Fi sound packs
+Pixel Frog: Pixel Adventure trap sprites
+Oink55: Fantasy UI wood panels and buttons
+LorisC: laser turret and fireball sprites
+Eduard Scarpato: Graveyard tileset
+Will Tice / unTied Games: Super Pixel Effects Gigapack
+Frostwindz: smoke and dust effects
+Anokolisa: mountain and sky backgrounds, and ground tiles
+Blacis: trees on the maps and in the backgrounds
+SpritePilot: desert background
+ansimuz: factory background
+Reff Pixels: app icons
+Ibib / Celerybib: chat emojis
+
+The full license notices are at https://traprush.io/License.txt
+
+The wiki's text is set in Nunito (SIL Open Font License 1.1).
