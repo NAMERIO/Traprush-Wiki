@@ -5,6 +5,7 @@ import { html } from "./html.ts";
 import { pageTitle, pathParts, resolvePage, search, searchUrl } from "./page.ts";
 import { mountSounds, stopSound } from "./sound.ts";
 import { href, image } from "./ui.ts";
+import { countVisit, mountVisits } from "./visits.ts";
 
 const main = document.getElementById("main")!;
 
@@ -78,6 +79,7 @@ async function route() {
     document.querySelectorAll<HTMLDetailsElement>(".menu details").forEach((menu) => (menu.open = false));
     document.querySelector<HTMLElement>(".suggestions")!.hidden = true;
     page.mount?.(main);
+    if (!page.hidden) countVisit(pathParts(pathname).map((part) => `/${part}`).join("") + "/", page.title || "Main page");
     const y: number | undefined = history.state?.y;
     const target = hash && document.getElementById(decodeURIComponent(hash.slice(1)));
     if (y !== undefined) scrollTo(0, y);
@@ -135,6 +137,7 @@ try {
     renderChrome();
     mountRouter();
     mountSounds();
+    mountVisits();
     await route();
 } catch (error) {
     console.error(error);
